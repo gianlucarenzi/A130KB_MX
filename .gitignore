@@ -3,3 +3,5 @@
 /Atari130MX/Atari130MX.kicad_prl
 /Atari130MX/Atari130MX.kicad_pro
 /Atari130MX/fp-info-cache
+*.kicad_pcb-bak
+*.sch-bak
